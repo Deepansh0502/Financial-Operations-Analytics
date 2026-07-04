@@ -119,9 +119,7 @@ Models evaluated:
 
 -   Logistic Regression
 -   Random Forest
--   Gradient Boosting
--   XGBoost (if available)
-
+  
 ### 4.5 Model Comparison & Evaluation
 
 Evaluation metrics:
